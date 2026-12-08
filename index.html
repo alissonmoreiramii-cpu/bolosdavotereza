@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caderno de Bolos da Vó Tereza | 500+ Receitas Zero Glúten, Lactose e Açúcar</title>
+  <meta name="description"
+    content="Aprenda a fazer bolos fofinhos e molhadinhos sem glúten, lactose e açúcar com ingredientes baratos de liquidificador. Mais de 500 receitas testadas que nunca solam.">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20%22100%22><text y=%22.9em%22 font-size=%2290%22>🍰</text></svg>">
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos Personalizados -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Pinterest Tag (Multi-Conta por ?pt_acc=conta1 / conta2) -->
+  <script>
+    (function () {
+      var PINTEREST_TAGS = {
+        'conta1': '2613976079189'
+        // Adicione sua 2ª conta aqui: , 'conta2': 'ID_DA_TAG_CONTA_2'
+      };
+      var params = new URLSearchParams(window.location.search);
+      var acc = (params.get('pt_acc') || '').trim().toLowerCase();
+      if (acc && PINTEREST_TAGS[acc]) {
+        try { localStorage.setItem('_pt_acc', acc); } catch (_) { }
+      } else {
+        try { acc = localStorage.getItem('_pt_acc') || 'conta1'; } catch (_) { acc = 'conta1'; }
+      }
+      var tagId = PINTEREST_TAGS[acc] || PINTEREST_TAGS['conta1'];
+      !function (e) {
+        if (!window.pintrk) {
+          window.pintrk = function () {
+            window.pintrk.queue.push(Array.prototype.slice.call(arguments))
+          }; var
+            n = window.pintrk; n.queue = [], n.version = "3.0"; var
+              t = document.createElement("script"); t.async = !0, t.src = e; var
+                r = document.getElementsByTagName("script")[0];
+          r.parentNode.insertBefore(t, r)
+        }
+      }("https://s.pinimg.com/ct/core.js");
+      pintrk('load', tagId);
+      pintrk('page');
+      pintrk('track', 'pagevisit');
+    })();
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none;" alt=""
+      src="https://ct.pinterest.com/v3/?event=init&tid=2613976079189&noscript=1" />
+  </noscript>
+  <!-- End Pinterest Tag -->
+
+  <!-- PinTrack Attribution & Checkout Tracking -->
+  <script src="https://pintrack.alwaysdata.net/pintrack.js" data-site-id="pt_b3ea2bd99164b91f"
+    data-checkout-domains="pay.cakto.com.br" async></script>
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       BARRA DE URGÊNCIA SUPERIOR (TOP TICKER)
+       ========================================================================== -->
+  <header class="top-ticker" id="top-bar">
+    <span class="highlight">🔥 OFERTA EXCLUSIVA DO PINTEREST</span>
+    <span>O desconto especial de <strong>R$ 29,90</strong> expira em:</span>
+    <div class="countdown-box" id="countdown-timer">14:35</div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         SEÇÃO 1: DOBRA PRINCIPAL (HERO SECTION)
+         ========================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Lado Esquerdo: Copy Principal & Oferta -->
+          <div class="hero-text-content">
+            <div class="badge-tag">
+              👵 <span>O Segredo Antigo das Receitas de Família</span>
+            </div>
+
+            <h1 class="hero-title">
+              Coma Bolo Quentinho e Fofinho Todos os Dias <span class="highlight-text">Sem Culpa</span>, Sem Inchar e
+              Sem Gastar Fortunas!
+            </h1>
+
+            <p class="hero-subtitle">
+              Descubra mais de <strong>500 receitas práticas de liquidificador</strong> — 100% livres de glúten, lactose
+              e açúcar refinado — feitas com ingredientes baratos que você já tem no armário, que ficam prontas em 20
+              minutos e <strong>nunca solam</strong> no forno.
+            </p>
+
+            <div class="social-proof-hero">
+              <span class="stars">★★★★★</span>
+              <span class="rating-text"><strong>4.9/5</strong> (+4.800 leitoras voltaram a tomar café da tarde com
+                prazer)</span>
+            </div>
+
+            <!-- Botão de Ação com Foco no Benefício -->
+            <a href="#oferta" class="btn-cta" id="hero-cta-btn">
+              <span>QUERO MEU CADERNO DE RECEITAS POR APENAS R$ 29,90</span>
+              <span class="btn-subtext">⚡ Acesso Imediato no seu E-mail & WhatsApp</span>
+            </a>
+
+            <div class="cta-guarantee-note">
+              <span>🛡️ Satisfação garantida ou seu dinheiro de volta em até 7 dias</span>
+            </div>
+          </div>
+
+          <!-- Lado Direito: Imagem Hero Estilo Pinterest com Badges Flutuantes -->
+          <div class="hero-visual-wrapper">
+            <div class="hero-image-card">
+              <img src="images/hero_cake.jpg" alt="Fatia fofinha de bolo de chocolate saudável com cobertura escorrendo"
+                width="600" height="450" loading="eager">
+
+              <!-- Floating Pills -->
+              <div class="floating-pill pill-1">
+                <span class="pill-icon">✨</span>
+                <span>Zero Glúten, Lactose e Açúcar</span>
+              </div>
+
+              <div class="floating-pill pill-2">
+                <span class="pill-icon">⏱️</span>
+                <span>Pronto em 20 Minutos</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 2: AGITAÇÃO DA DOR (IDENTIFICAÇÃO & EMPATIA)
+         ========================================================================== -->
+    <section class="pain-section" id="dores">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-badge">Você se reconhece nisso?</span>
+          <h2 class="section-title">Fazer dieta não deveria significar abrir mão da melhor parte da vida.</h2>
+          <p class="section-description">Se você já tentou cortar o glúten e o açúcar, provavelmente já passou por
+            alguma destas situações frustrantes:</p>
+        </div>
+
+        <div class="pain-grid">
+
+          <!-- Card 1 -->
+          <div class="pain-card">
+            <div class="pain-icon-box">☕</div>
+            <h4>A Vontade e a Culpa</h4>
+            <p>
+              Não tem nada mais triste do que aquele café da tarde com a família reunida rindo e comendo um bolo
+              fofinho... enquanto você fica no canto mastigando uma bolacha de arroz seca sem graça, sentindo aquela
+              pontada de culpa só de ter vontade de comer doce.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="pain-card">
+            <div class="pain-icon-box">💸</div>
+            <h4>A Decepção dos Ingredientes Caros</h4>
+            <p>
+              Você decide tentar ser saudável: entra no mercado, gasta R$ 45 num saquinho minúsculo de farinha de
+              amêndoas, compra xilitol e adoçantes que deixam a boca amarga e passa 1 hora na cozinha sujando todas as
+              panelas para seguir uma receita de blog.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="pain-card">
+            <div class="pain-icon-box">🍞</div>
+            <h4>A Frustração do Bolo Solado</h4>
+            <p>
+              Aí o forno apita... você abre cheia de esperança e encontra um bolo duro como pedra, seco feito papelão ou
+              solado parecendo borracha. O seu dinheiro foi para a lata de lixo e a sua vontade de comer um docinho
+              continuou lá.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Callout de Empatia & Alívio -->
+        <div class="pain-callout">
+          <span class="callout-icon">💡</span>
+          <p>
+            <strong>A culpa nunca foi sua!</strong> O problema é que a maioria das receitas da internet foi inventada
+            por quem não entende do ponto e da umidade correta da massa. Fazer bolo saudável fofinho não requer
+            ingredientes importados — requer o método certo.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 3: APRESENTAÇÃO DA SOLUÇÃO (O PRODUTO)
+         ========================================================================== -->
+    <section class="solution-section" id="produto">
+      <div class="container">
+
+        <div class="solution-grid">
+
+          <!-- Mockup 3D Realista -->
+          <div class="mockup-wrapper">
+            <img src="images/ebook_bundle_mockup.jpg" alt="Mockup 3D do Caderno de Bolos da Vó Tereza no Tablet e Livro"
+              class="mockup-img" width="580" height="435" loading="lazy">
+            <div class="mockup-badge">
+              📖 Edição Especial Digital Ilustrada
+            </div>
+          </div>
+
+          <!-- Detalhes e Benefícios -->
+          <div class="solution-content">
+            <span class="section-badge">A Solução Definitiva</span>
+            <h2 class="section-title">Conheça o Caderno de Bolos da Vó Tereza</h2>
+            <p class="section-description" style="margin-bottom: 24px;">
+              O resgate do sabor inconfundível da casa de vó, agora 100% amigo da sua saúde, da sua digestão e da sua
+              balança.
+            </p>
+
+            <div class="features-list">
+
+              <div class="feature-item">
+                <span class="feature-emoji">🥣</span>
+                <div class="feature-content">
+                  <h4>Bateu no Liquidificador, Está Pronto!</h4>
+                  <p>Sem batedeiras pesadas nem sujeira na pia. Mais de 80% das receitas você só joga tudo no
+                    liquidificador por 3 minutos e leva direto pra assadeira.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-emoji">🏷️</span>
+                <div class="feature-content">
+                  <h4>Ingredientes Simples do Mercadinho da Esquina</h4>
+                  <p>Chega de farinhas caríssimas de empório gourmet. Aqui usamos ingredientes acessíveis, baratos e
+                    fáceis de achar em qualquer mercadinho de bairro.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-emoji">🍰</span>
+                <div class="feature-content">
+                  <h4>Mais de 500 Variações de Puro Desejo</h4>
+                  <p>Bolo de Cenoura com Calda Quente, Fubá Cremoso com Goiabada, Milho da Roça, Banana com Canela,
+                    Laranja Aveludado e Brownies Densos tipo Fudge.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-emoji">🌿</span>
+                <div class="feature-content">
+                  <h4>Selo Triplo Zero (0% Glúten, Lactose e Açúcar)</h4>
+                  <p>Perfeito para quem quer desinchar a barriga, emagrecer com prazer, além de pessoas com intolerância
+                    alimentar ou diabetes que buscam segurança.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-emoji">👵</span>
+                <div class="feature-content">
+                  <h4>O Toque Secreto da Vó Tereza para Nunca Solar</h4>
+                  <p>A combinação perfeita de fibras e umidade que faz o bolo crescer alto, desmanchar na boca e
+                    continuar fofinho até no dia seguinte.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 4: EMPILHAMENTO DE BÔNUS (OFERTA IRRESISTÍVEL)
+         ========================================================================== -->
+    <section class="bonus-section" id="bonus">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-badge">Presentes Especiais</span>
+          <h2 class="section-title">Compre Hoje e Leve 3 Bônus Exclusivos 100% Grátis</h2>
+          <p class="section-description">
+            A Vó Tereza preparou mais 3 guias complementares para transformar todas as refeições da sua família em
+            momentos deliciosos e saudáveis:
+          </p>
+        </div>
+
+        <div class="bonus-grid">
+
+          <!-- Bônus 1 -->
+          <div class="bonus-card">
+            <div class="bonus-tag">🎁 BÔNUS #1 • HOJE É GRÁTIS</div>
+            <div class="bonus-header">
+              <span class="bonus-number">50 Receitas</span>
+              <h4>O Guia Secreto dos Salgados Fit</h4>
+            </div>
+            <div class="bonus-body">
+              <p>
+                Coxinhas douradas com massa de batata-doce, empadões com recheio cremoso de frango, tortas de
+                liquidificador e quiches proteicas sem farinha de trigo.
+              </p>
+              <div class="bonus-pricing">
+                <div class="old-price">Vendido separadamente por: R$ 47,00</div>
+                <div class="new-price">Hoje: GRÁTIS</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bônus 2 -->
+          <div class="bonus-card">
+            <div class="bonus-tag">🎁 BÔNUS #2 • HOJE É GRÁTIS</div>
+            <div class="bonus-header">
+              <span class="bonus-number">50 Receitas</span>
+              <h4>Docinhos de Festa & Sobremesas de Colher</h4>
+            </div>
+            <div class="bonus-body">
+              <p>
+                Brigadeiros gourmet de colher, beijinhos de coco tostado, trufas proteicas e mousses aveludadas sem
+                leite condensado tradicional, perfeitos para a TPM.
+              </p>
+              <div class="bonus-pricing">
+                <div class="old-price">Vendido separadamente por: R$ 37,00</div>
+                <div class="new-price">Hoje: GRÁTIS</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bônus 3 -->
+          <div class="bonus-card">
+            <div class="bonus-tag">🎁 BÔNUS #3 • HOJE É GRÁTIS</div>
+            <div class="bonus-header">
+              <span class="bonus-number">50 Receitas</span>
+              <h4>Pães Caseiros Quentinhos Sem Glúten</h4>
+            </div>
+            <div class="bonus-body">
+              <p>
+                Pãezinhos de queijo fit de 3 ingredientes, pão francês saudável com casca crocante e pães de frigideira
+                em 5 minutos que deixam o estômago leve e saciado.
+              </p>
+              <div class="bonus-pricing">
+                <div class="old-price">Vendido separadamente por: R$ 47,00</div>
+                <div class="new-price">Hoje: GRÁTIS</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bonus-anchor-banner">
+          🎉 <strong>Mais de R$ 131,00 apenas em bônus</strong> que você vai receber a custo ZERO garantindo seu caderno
+          nesta página!
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 5: A OFERTA & ANCORAGEM DE PREÇO (CHECKOUT BOX)
+         ========================================================================== -->
+    <section class="offer-section" id="oferta">
+      <div class="container">
+
+        <div class="pricing-box">
+          <div class="pricing-ribbon">
+            🌟 OFERTA ESPECIAL DE LANÇAMENTO • MAIS DE 80% DE DESCONTO
+          </div>
+
+          <div class="pricing-content">
+            <h3 style="font-family: var(--font-serif); font-size: 1.85rem; margin-bottom: 8px;">
+              Vamos Fazer as Contas Juntas?
+            </h3>
+            <p style="color: var(--color-text-muted); font-size: 0.96rem; margin-bottom: 24px;">
+              Veja tudo o que está incluso no seu pacote completo:
+            </p>
+
+            <!-- Tabela de Ancoragem de Preço -->
+            <div class="summary-list">
+              <div class="summary-item">
+                <span class="item-name">📖 Caderno de Bolos da Vó Tereza (+500 Receitas)</span>
+                <span class="item-value">R$ 67,00</span>
+              </div>
+              <div class="summary-item">
+                <span class="item-name">🎁 Bônus 1: Guia 50 Salgados Fit & Práticos</span>
+                <span class="item-value">R$ 47,00</span>
+              </div>
+              <div class="summary-item">
+                <span class="item-name">🎁 Bônus 2: 50 Docinhos de Festa & Sobremesas</span>
+                <span class="item-value">R$ 37,00</span>
+              </div>
+              <div class="summary-item">
+                <span class="item-name">🎁 Bônus 3: 50 Pães Caseiros Quentinhos Sem Glúten</span>
+                <span class="item-value">R$ 47,00</span>
+              </div>
+              <div class="total-anchor-row">
+                <span>VALOR TOTAL DE TUDO:</span>
+                <span class="striked">R$ 198,00</span>
+              </div>
+            </div>
+
+            <!-- Exibição de Preço Final -->
+            <div class="price-display">
+              <div class="price-subhead">Hoje nesta página você leva tudo por apenas:</div>
+              <div class="installment-price">
+                <span class="prefix">5x de </span><span class="number">R$ 6,88</span>
+              </div>
+              <div class="cash-price">ou apenas R$ 29,90 à vista</div>
+              <div class="daily-comparison">
+                ☕ Apenas R$ 0,22 ao dia — menos que uma mordida em um salgado de padaria!
+              </div>
+            </div>
+
+            <!-- Botão Principal de Compra -->
+            <!-- NOTA: Substitua o href pelo seu link de checkout da Hotmart / Kiwify / Braip / Eduzz -->
+            <a href="https://pay.cakto.com.br/3ag89kg_598184" class="btn-cta" id="main-buy-btn" target="_blank"
+              rel="noopener">
+              <span>SIM! QUERO ACESSO IMEDIATO A TODAS AS RECEITAS</span>
+              <span class="btn-subtext">🔒 Clique Aqui Para Finalizar Sua Compra Segura</span>
+            </a>
+
+            <!-- Badges de Segurança e Formas de Pagamento -->
+            <div class="payment-badges">
+              <span>⚡ Acesso Instantâneo</span>
+              <span>🔒 Ambiente Criptografado</span>
+              <span>💳 Cartão, Pix ou Boleto</span>
+              <span>📱 Compatível com Celular, Tablet e PC</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 6: GARANTIA BLINDADA (DESAFIO DA VÓ TEREZA)
+         ========================================================================== -->
+    <section class="guarantee-section" id="garantia">
+      <div class="container">
+
+        <div class="guarantee-card">
+          <div class="guarantee-author-photo">
+            <img src="images/vo_tereza.jpg" alt="Vó Tereza sorrindo com carinho em sua cozinha" width="200" height="200"
+              loading="lazy">
+            <div class="guarantee-badge-seal">🏅 GARANTIA DE 7 DIAS</div>
+          </div>
+
+          <div class="guarantee-content">
+            <h3>Faça o Desafio da Vó Tereza: O Primeiro Bolo Tem Que Ficar Fofinho!</h3>
+            <p>
+              Eu tenho tanta certeza de que essas receitas vão resgatar a alegria dos seus cafés da tarde que <strong>eu
+                assumo 100% do risco no meu nome</strong>.
+            </p>
+            <p>
+              <strong>Funciona assim:</strong> Você garante o seu Caderno hoje, abre no seu celular ou imprime, escolhe
+              a receita que der mais água na boca e coloca no forno.
+            </p>
+            <p>
+              Se o bolo não crescer, se você achar os ingredientes caros, ou se por qualquer motivo você não se
+              apaixonar perdidamente pelo sabor... <strong>basta me mandar uma mensagem em até 7 dias</strong>. Eu
+              devolvo cada centavo do seu dinheiro imediatamente. Sem burocracia e sem ressentimentos.
+            </p>
+
+            <a href="#oferta" class="btn-cta" style="margin-top: 14px; max-width: 440px;">
+              <span>ACEITAR O DESAFIO E PEGAR MEU CADERNO</span>
+              <span class="btn-subtext">Sem risco nenhum para você!</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 7: DEPOIMENTOS / PROVA SOCIAL REALISTA
+         ========================================================================== -->
+    <section class="testimonials-section" id="depoimentos">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-badge">Quem Já Provou, Aprovou</span>
+          <h2 class="section-title">O que as alunas estão falando na cozinha</h2>
+          <p class="section-description">Mulheres comuns que voltaram a comer bolo no café da tarde sem dor na barriga e
+            sem culpa.</p>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <div class="testimonial-card">
+            <div>
+              <div class="user-profile">
+                <div class="avatar-circle">M</div>
+                <div class="user-info">
+                  <h5>Mariana Duarte</h5>
+                  <span>Rio de Janeiro - RJ • Há 2 semanas</span>
+                </div>
+              </div>
+              <div class="stars" style="margin-bottom: 10px;">★★★★★</div>
+              <p class="testimonial-text">
+                "Eu sou celíaca há 4 anos e já tinha desistido de comer bolo que não parecesse esponja de lavar louça.
+                Ontem fiz o bolo de fubá com goiabada da Vó Tereza e quase chorei na mesa. Ficou tão macio que meu
+                marido nem percebeu que era sem glúten!"
+              </p>
+            </div>
+            <span class="cake-baked-tag">Feito: Bolo de Fubá Cremoso</span>
+          </div>
+
+          <div class="testimonial-card">
+            <div>
+              <div class="user-profile">
+                <div class="avatar-circle" style="background-color: #D48B55;">C</div>
+                <div class="user-info">
+                  <h5>Carla Silveira</h5>
+                  <span>Belo Horizonte - MG • Há 5 dias</span>
+                </div>
+              </div>
+              <div class="stars" style="margin-bottom: 10px;">★★★★★</div>
+              <p class="testimonial-text">
+                "O que eu mais amei foi não ter que gastar 50 reais numa farinha cara. Usei o que já tinha em casa e o
+                bolo de cenoura com calda de chocolate ficou divino! Já perdi 2kg esse mês só trocando o pão francês por
+                essas receitas."
+              </p>
+            </div>
+            <span class="cake-baked-tag">Feito: Cenoura com Chocolate</span>
+          </div>
+
+          <div class="testimonial-card">
+            <div>
+              <div class="user-profile">
+                <div class="avatar-circle" style="background-color: #7A3B22;">A</div>
+                <div class="user-info">
+                  <h5>Aparecida Ramos</h5>
+                  <span>Campinas - SP • Há 1 semana</span>
+                </div>
+              </div>
+              <div class="stars" style="margin-bottom: 10px;">★★★★★</div>
+              <p class="testimonial-text">
+                "Sou diabética e sentia muita falta de um docinho quentinho à tarde. As receitas são super fáceis, tudo
+                no liquidificador mesmo. Meus netos pedem esse bolo todo fim de semana e a minha glicemia não sobe
+                nada!"
+              </p>
+            </div>
+            <span class="cake-baked-tag">Feito: Bolo de Banana e Canela</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         SEÇÃO 8: PERGUNTAS FREQUENTES (FAQ ACCORDION)
+         ========================================================================== -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-badge">Dúvidas Frequentes</span>
+          <h2 class="section-title">Ainda tem alguma dúvida? Nós respondemos!</h2>
+          <p class="section-description">Tudo o que você precisa saber antes de garantir seu material com total
+            segurança.</p>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item active">
+            <button class="faq-question" type="button">
+              <span>Como vou receber o acesso ao material?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Assim que o seu pagamento for confirmado (no Pix ou Cartão a liberação é imediata), você receberá um
+              e-mail com o link de acesso exclusivo para baixar todo o material em formato PDF. Você também pode receber
+              o link no seu WhatsApp para abrir sempre que quiser.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Serve para quem tem diabetes ou intolerâncias graves?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Sim! Todas as mais de 500 receitas foram desenvolvidas com o princípio Triplo Zero: ZERO glúten, ZERO
+              lactose e ZERO açúcar refinado. Usamos adoçantes naturais de baixo índice glicêmico e ingredientes limpos,
+              perfeitos para celíacas, diabéticas ou intolerantes.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Os ingredientes são caros ou difíceis de achar?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Não! Esse é o maior diferencial do método da Vó Tereza. Você não vai precisar comprar farinhas de R$ 50 o
+              quilo em empórios caros. A grande maioria das receitas usa ingredientes baratos e fáceis que você encontra
+              em qualquer supermercado de bairro comum.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Preciso ter batedeira ou saber cozinhar bem?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              De jeito nenhum! Mais de 80% das receitas são de liquidificador: basta bater os ingredientes líquidos,
+              misturar os secos na tigela ou no próprio copo, colocar na assadeira e ligar o forno. As instruções são
+              explicadas passo a passo de forma simples, como uma conversa de vó.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>E se eu não gostar das receitas?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Você conta com a nossa Garantia Incondicional de 7 Dias. Se você fizer o primeiro bolo e achar que ele não
+              ficou fofinho, ou simplesmente não gostar por qualquer razão, basta enviar uma única mensagem para o nosso
+              suporte que devolveremos 100% do seu dinheiro.
+            </div>
+          </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+          <a href="#oferta" class="btn-cta" style="max-width: 460px; margin: 0 auto;">
+            <span>QUERO GARANTIR MINHAS RECEITAS POR R$ 29,90</span>
+            <span class="btn-subtext">Aproveite a condição especial do Pinterest</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ==========================================================================
+       RODAPÉ (FOOTER)
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo">👵 Caderno de Bolos da Vó Tereza</div>
+      <p>O prazer de comer doces e bolos com sabor de verdade e saúde plena.</p>
+
+      <div class="footer-links">
+        <a href="#termos">Termos de Uso</a>
+        <a href="#privacidade">Políticas de Privacidade</a>
+        <a href="#contato">Suporte ao Cliente</a>
+      </div>
+
+      <p class="disclaimer">
+        Este produto não substitui o parecer médico profissional. Sempre consulte um médico ou nutricionista para tratar
+        de assuntos relativos à sua saúde. Os resultados podem variar de pessoa para pessoa.
+      </p>
+
+      <p style="margin-top: 16px; font-size: 0.78rem;">
+        &copy; 2026 Caderno de Bolos da Vó Tereza. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       BARRA FLUTUANTE INFERIOR MOBILE (STICKY BOTTOM BAR)
+       ========================================================================== -->
+  <aside class="sticky-mobile-bar" id="sticky-mobile-bar" aria-label="Ação rápida de compra">
+    <div class="mobile-price-info">
+      <span class="label">Caderno + 3 Bônus</span>
+      <span class="val">5x R$ 6,88</span>
+    </div>
+    <a href="#oferta" class="btn-cta">
+      <span>COMPRAR AGORA</span>
+      <span class="btn-subtext">R$ 29,90 à vista</span>
+    </a>
+  </aside>
+
+
+  <!-- ==========================================================================
+       TOAST DE PROVA SOCIAL DINÂMICA (NOTIFICAÇÃO DE COMPRA)
+       ========================================================================== -->
+  <div class="social-toast" id="social-toast" role="status" aria-live="polite">
+    <img src="images/hero_cake.jpg" alt="Foto miniatura do bolo" class="toast-img" width="44" height="44">
+    <div class="toast-text">
+      <strong id="toast-customer-name">Mariana D.</strong> de <span id="toast-customer-city">São Paulo - SP</span>
+      <br>acabou de garantir o Caderno da Vó Tereza!
+      <span class="toast-time" id="toast-time-ago">há 2 minutos</span>
+    </div>
+  </div>
+
+
+  <!-- Scripts Interativos -->
+  <script src="script.js"></script>
+</body>
+
+</html>
